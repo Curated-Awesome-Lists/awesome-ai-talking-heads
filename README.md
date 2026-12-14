@@ -89,6 +89,7 @@ Welcome to the Awesome List for Talking Head Generation! This curated collection
 - [Mel McGee's Talkbots](https://sourceforge.net/projects/talkbots/): A complete multi-browser, multi-platform talking head application in SVG suitable for web sites or as an avatar. 🗣️
 - [face3D_chung](https://sourceforge.net/projects/face3dchung/): Create 3D character avatar head objects with texture from a single photo for your games. 🎮
 - [CrazyTalk](https://www.g2.com/products/crazytalk/reviews): Exciting features for 3D head creation and automation. 🤪
+- [Selvia AI](https://selviaai.com): Live, realistic 3D talking avatars for websites and kiosks, with an API and an MCP server.
 - [tts avatar free download - SourceForge](https://sourceforge.net/directory/?q=tts%20avatar) : Mel McGee's Talkbots is a complete multi-browser, multi-platform talking head. (🔧👄)
 - [Verbatim AI - Product Information, Latest Updates, and Reviews 2023](https://www.producthunt.com/products/verbatim-ai) : A simple yet powerful API to generate AI "talking head" videos in near real-time with Verbatim AI. Add interest, intrigue, and dynamism to your chat bots! (🔧👄)
 - [Best Open Source BASIC 3D Modeling Software](https://sourceforge.net/directory/3d-modeling/basic/) : Includes talk3D_chung, a small example using obj models created with face3D_chung, and speak3D_chung_dll, a dll to load and display face3D_chung talking avatars. (🛠️🎭)
