@@ -86,6 +86,7 @@ Welcome to the Awesome List for Talking Head Generation! This curated collection
 
 - [LUCIA](https://sourceforge.net/projects/lucia/): Development of a MPEG-4 Talking Head Engine. 💻
 - [Yepic Studio](https://www.g2.com/products/yepic-studio/reviews): Create and dub talking head-style videos in minutes without expensive equipment. 🎥
+- [AIVideoChat Conversational AI Avatar](https://aivideochat.im/conversational-ai-avatar): Real-time browser WebRTC voice-to-video talking characters with camera-off privacy and zero installs.
 - [Mel McGee's Talkbots](https://sourceforge.net/projects/talkbots/): A complete multi-browser, multi-platform talking head application in SVG suitable for web sites or as an avatar. 🗣️
 - [face3D_chung](https://sourceforge.net/projects/face3dchung/): Create 3D character avatar head objects with texture from a single photo for your games. 🎮
 - [CrazyTalk](https://www.g2.com/products/crazytalk/reviews): Exciting features for 3D head creation and automation. 🤪
